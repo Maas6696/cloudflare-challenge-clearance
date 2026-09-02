@@ -3,17 +3,18 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "cloudflare-5s-challenge"
+name = "cloudflare-challenge-clearance"
 version = "1.0.0"
-description = "Detect and clear the Cloudflare 5s 'Just a moment...' interstitial via the Peak API - proof-of-work challenge, cf_clearance cookie, headless-friendly."
+description = "Bypass the Cloudflare challenge (Just a moment / 5s) in Python and get a valid cf_clearance cookie via the Peak API - headless-friendly, proxy-aware."
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
 authors = [{ name = "Peak" }]
 keywords = [
-  "cloudflare", "cloudflare-5s", "5s-challenge", "just-a-moment",
-  "cf-clearance", "interstitial", "captcha", "bypass", "web-scraping",
-  "anti-bot", "peak",
+  "cf_clearance", "cf-clearance", "cloudflare", "cloudflare-challenge",
+  "cloudflare-bypass", "just-a-moment", "5s-challenge", "interstitial",
+  "cloudflare-scraper", "web-scraping", "scraper", "anti-bot", "python",
+  "bypass", "peak",
 ]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -36,10 +37,10 @@ dependencies = []
 cf-5s-challenge = "cf5s_challenge:main"
 
 [project.urls]
-Homepage = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-5s-challenge"
-Documentation = "https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-5s-challenge"
-Pricing = "https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-5s-challenge"
-Source = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-5s-challenge"
+Homepage = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-challenge-clearance"
+Documentation = "https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-challenge-clearance"
+Pricing = "https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-challenge-clearance"
+Source = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-challenge-clearance"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]

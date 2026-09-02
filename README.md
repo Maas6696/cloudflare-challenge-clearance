@@ -1,31 +1,32 @@
-<a href="https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-5s-challenge">
+<a href="https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-challenge-clearance">
   <img src="./assets/peak-banner.png" alt="Peak - solve Cloudflare Turnstile & the 5s challenge in ~1s" width="100%">
 </a>
 
-# How to Clear the Cloudflare 5s Challenge: Complete Guide
+# How to Bypass the Cloudflare Challenge and Get cf_clearance in Python: Complete Guide
 
-The Cloudflare "Just a moment..." page - the non-interactive **5s challenge** -
-is one of the most common walls on the modern web. It does not ask for a CAPTCHA.
-It runs a JavaScript proof-of-work interstitial that a headless client cannot
-execute, and until it passes, the page returns nothing but the interstitial.
-For scrapers, automated browsers, and API clients, that page stops data
-collection cold.
+The Cloudflare challenge - the "Just a moment..." or "Checking your browser"
+interstitial - is the most common wall on the modern web. It does not ask for a
+CAPTCHA. It runs a JavaScript challenge that a headless client cannot execute,
+and until it passes, Cloudflare issues no **`cf_clearance`** cookie and returns
+nothing but the interstitial. For scrapers, automated browsers, and API clients,
+that page stops data collection cold.
 
-In this guide we explain what the 5s challenge actually does, how to detect it,
-and how to clear it - including automated-browser approaches and a
-CAPTCHA-solving service that returns a usable `cf_clearance` cookie.
+In this guide we explain what the Cloudflare challenge actually does, how to
+detect it, and how to bypass it in Python - including automated-browser
+approaches and a CAPTCHA-solving service that returns a usable `cf_clearance`
+cookie.
 
 **Table of Contents:**
-- Understanding the 5s Challenge
+- Understanding the Cloudflare Challenge
 - What the interstitial checks
     - JavaScript proof-of-work
     - Browser environment signals
     - IP and TLS reputation
-- How to get past it
+- How to Bypass Cloudflare in Python
     - Automated browsers
     - High-quality proxies
     - CAPTCHA solving services
-- Clearing it with the Peak API
+- Getting cf_clearance with the Peak API
 - Bonus Code
 ## Understanding the 5s Challenge
 
@@ -140,12 +141,12 @@ apply_to_session(session, result)   # sets cookies + UA on your session
 
 ## Powered by Peak
 
-This package uses [Peak](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-5s-challenge) to solve Turnstile.
+This package uses [Peak](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-challenge-clearance) to solve Turnstile.
 - Solve Cloudflare Turnstile & the 5s challenge in about a second
 - Pay only for successful solves - from $1 / 1,000
 - Free API key, no card. Use code **`PEAKGH`** for bonus trial credit.
 
-[Get your free API key](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-5s-challenge) • [Docs](https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-5s-challenge) • [Pricing](https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-5s-challenge)
+[Get your free API key](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-challenge-clearance) • [Docs](https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-challenge-clearance) • [Pricing](https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cloudflare-challenge-clearance)
 
 ## License
 
