@@ -151,3 +151,7 @@ This package uses [Peak](https://peak.fo/?utm_source=github&utm_medium=readme&ut
 ## License
 
 MIT
+
+## Getting a clearance through a solver
+
+`examples/peak_clearance.py` shows the production path: solve through Peak Solutions with one sticky exit, install the returned cookies, then load the page with the same proxy.
